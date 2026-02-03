@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/StartMenu.unity
+    guid: 4c5079e7e4fca7240b1d066ef50d9cf8
+  - enabled: 1
+    path: Assets/Scenes/PlotScene.unity
+    guid: 5b442e3c84826624982f115953e1db58
+  - enabled: 1
+    path: Assets/Scenes/1PlatformerScene.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/TrashSortingScene.unity
+    guid: 2b77fe40c6977594b8bea6d80d3dbd0a
+  - enabled: 1
+    path: Assets/Scenes/2PlatformerScene.unity
+    guid: 502c037e3d1ffa842b3967b903f4fd30
+  - enabled: 1
+    path: Assets/Scenes/RhythmGameScene.unity
+    guid: 8a5aa78bc6567e440ba287053de1c65a
+  - enabled: 1
+    path: Assets/Scenes/3PlatformerScene.unity
+    guid: dc72c1671767e9a4d963b10ae1efcefb
+  - enabled: 1
+    path: Assets/Scenes/BossLevel.unity
+    guid: 288806c22e865e9478e416b448427f9b
+  - enabled: 1
+    path: Assets/Scenes/VictoryPanel.unity
+    guid: d99558d63e6f25a45a03b8b0b2076472
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 3590b91b4603b465dbb4216d601bff33, type: 3}
+  m_UseUCBPForAssetBundles: 0
